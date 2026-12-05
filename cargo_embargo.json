@@ -1,0 +1,13 @@
+{
+  "features": [],
+  "min_sdk_version": "29",
+  "run_cargo": false,
+  "module_name_overrides": {
+    "external_rust_crates_codespan-reporting_license": "external_rust_crates_codespan-reporting-0.12_license",
+    "libcodespan_reporting": "libcodespan_reporting_0_12"
+  },
+  "workspace_excludes": [
+    "codespan",
+    "codespan-lsp"
+  ]
+}
